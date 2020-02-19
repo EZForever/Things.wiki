@@ -1,0 +1,1 @@
+This is a test about whether GitHub allows `.` inside of wiki links.
